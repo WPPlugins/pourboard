@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pourboard/menu",
+	"title": "PourBoard menu",
+	"category": "widgets",
+	"icon": "list-view",
+	"description": "Your live tap list, drink list or coffee menu, as edited under PourBoard in the dashboard.",
+	"keywords": [ "tap list", "beer menu", "drink menu", "wine list", "coffee menu" ],
+	"textdomain": "pourboard",
+	"attributes": {
+		"board": { "type": "string", "default": "" },
+		"layout": { "type": "string", "enum": [ "cards", "compact" ], "default": "cards" },
+		"mode": { "type": "string", "default": "menu" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./editor.js"
+}

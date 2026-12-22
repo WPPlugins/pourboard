@@ -1,0 +1,41 @@
+/* PourBoard board editor (dashboard). Mobile-first: bar staff update from a phone. */
+.pbw{max-width:980px}
+.pbw-card{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:12px 16px;margin:12px 0}
+.pbw-card h2{margin:4px 0 10px;font-size:1.2em}
+.pbw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px 16px}
+.pbw-field{display:flex;flex-direction:column;gap:4px}
+.pbw-field>span:first-child{font-weight:600}
+.pbw-field input,.pbw-field select,.pbw-field textarea{width:100%;max-width:none}
+.pbw-wide{grid-column:1/-1}
+.pbw-inline{display:flex;gap:6px}
+.pbw-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.pbw-actions{display:flex;flex-wrap:wrap;gap:6px}
+.pbw-count{font-weight:400;color:#646970;font-size:.8em;margin-left:6px}
+.pbw-items{list-style:none;margin:8px 0 0;padding:0}
+.pbw-item{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;border-top:1px solid #f0f0f1;padding:10px 0;margin:0}
+.pbw-item-name{font-weight:600;font-size:1.05em}
+.pbw-item-meta{color:#646970}
+.pbw-out .pbw-item-name,.pbw-out .pbw-item-meta{opacity:.55}
+.pbw-slot{display:inline-block;min-width:1.8em;color:#9a4b1c}
+.pbw-status-btn{min-width:110px;min-height:44px;border-radius:22px;border:2px solid currentColor;background:#fff;font-weight:700;cursor:pointer;padding:0 14px}
+.pbw-tone-ok{color:#2f7a4b}.pbw-tone-warn{color:#b7791f}.pbw-tone-out{color:#646970}.pbw-tone-soon{color:#2f5f9a}
+.pbw-item-tools{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 14px}
+.pbw-item-tools .button-link{min-height:32px}
+.pbw-del{color:#b32d2e}
+.pbw-form,.pbw-new{grid-column:1/-1;background:#f6f7f7;border-radius:6px;padding:12px;margin-top:6px}
+.pbw-new h3{margin:0 0 8px}
+.pbw-form fieldset{border:0;margin:10px 0 0;padding:0}
+.pbw-form legend{font-weight:600;margin-bottom:4px}
+.pbw-price{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px}
+.pbw-check{display:inline-block;margin:0 14px 6px 0}
+.pbw-qr{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:10px 0}
+.pbw-qr-img svg{display:block;width:160px;height:160px}
+.pbw-status{min-height:1.5em;font-weight:600}
+.pbw-ok{color:#2f7a4b}.pbw-error{color:#b32d2e}
+.pbw-pro-ok{color:#2f7a4b;font-weight:600;margin:6px 0}
+.pbw-colour{display:flex;gap:6px;align-items:center}
+.pbw-colour i{display:inline-block;width:24px;height:24px;border-radius:4px;border:1px solid #c3c4c7}
+.pbw-promos{list-style:none;margin:0;padding:0}
+.pbw-promo-row{display:grid;grid-template-columns:120px 1fr 90px auto;gap:10px;align-items:end;border-top:1px solid #f0f0f1;padding:8px 0}
+.pbw-promo-row img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:#eee}
+@media (max-width:600px){.pbw-card{padding:10px}.pbw-promo-row{grid-template-columns:1fr}}
